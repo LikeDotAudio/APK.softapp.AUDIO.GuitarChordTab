@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guitar Chord Tab Maker</title>
+  <!-- Part of the APK.audio project — http://APK.audio — made by Anthony Kuzub
+       MIT Licence. Free, for everyone, for ever. Full text in LICENSE at the root.
+
+       GUITAR CHORD TAB MAKER — a chord on a standard-tuned (E A D G B E) neck and
+       one of its inversions right beside it. Pick a chord, or put fingers on the
+       neck and it says what the chord could be. Add either shape to a tab sheet.
+       Follows Tune of Day's chords off the bus (Gui/Chords/TuneOfDay/Now) and says
+       what it shows (Gui/Chords/GuitarChordTab/Now). Theory: chords.js. -->
+  <script>if (window.top !== window.self) document.documentElement.classList.add('apk-embedded');</script>
+  <link rel="stylesheet" href="vendor/apk-contracts/apk-tokens.css">
+  <link rel="stylesheet" href="/FrontEnd/shared/apk-palette.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>🎸 Guitar Chord Tab Maker</h1>
+    <label>Root <select id="root" title="The chord's root"></select></label>
+    <label>Chord <select id="quality" title="The chord's quality"></select></label>
+    <input type="text" id="typed" placeholder="or type: Am7, D/F#, Bb6/9…" title="Type a chord name and press Enter" spellcheck="false">
+    <label class="follow" title="Show each chord Tune of Day plays, as it plays it (over the bus)">
+      <input type="checkbox" id="follow"> Follow Tune of Day
+    </label>
+    <label title="What the dots on the neck say">Dots
+      <select id="dots">
+        <option value="none">plain</option>
+        <option value="deg" selected>degree</option>
+        <option value="note">note</option>
+      </select>
+    </label>
+    <span class="status" id="status">…</span>
+  </header>
+
+  <p class="tuning">Tuning <b>E A D G B E</b> (standard, low to high) · tap the neck to place a finger, tap it again to lift it, tap above the nut to mute or open a string<span id="followLine"></span></p>
+
+  <main class="pair">
+    <section class="card" id="cardChord" aria-label="The chord">
+      <header>
+        <span class="role">Chord</span>
+        <h2 class="name"></h2>
+        <span class="inv"></span>
+      </header>
+      <div class="chips" role="group" aria-label="The chord's root lowest"></div>
+      <div class="neck"></div>
+      <div class="under">
+        <code class="shape" title="Low E to high e"></code>
+        <span class="cycle">
+          <button type="button" data-act="prev" title="An easier / lower shape">◀</button>
+          <span class="count"></span>
+          <button type="button" data-act="next" title="Another shape of the same chord">▶</button>
+        </span>
+        <span class="move">
+          <button type="button" data-act="up" title="Show the neck one fret lower">▲</button>
+          <button type="button" data-act="down" title="Show the neck one fret higher">▼</button>
+        </span>
+      </div>
+      <div class="actions">
+        <button type="button" data-act="strum" title="Hear it (this computer's speakers)">♪ Strum</button>
+        <button type="button" data-act="add" class="primary" title="Add this shape to the tab sheet">+ Tab</button>
+        <button type="button" data-act="reset" title="Back to the chord's best shape">Reset</button>
+      </div>
+      <div class="could"><b>What it could be</b><ol></ol></div>
+    </section>
+
+    <section class="card" id="cardInv" aria-label="An inversion of the chord">
+      <header>
+        <span class="role">Inversion</span>
+        <h2 class="name"></h2>
+        <span class="inv"></span>
+      </header>
+      <div class="chips" role="group" aria-label="Which chord tone is lowest"></div>
+      <div class="neck"></div>
+      <div class="under">
+        <code class="shape" title="Low E to high e"></code>
+        <span class="cycle">
+          <button type="button" data-act="prev" title="An easier / lower shape">◀</button>
+          <span class="count"></span>
+          <button type="button" data-act="next" title="Another shape of the same inversion">▶</button>
+        </span>
+        <span class="move">
+          <button type="button" data-act="up" title="Show the neck one fret lower">▲</button>
+          <button type="button" data-act="down" title="Show the neck one fret higher">▼</button>
+        </span>
+      </div>
+      <div class="actions">
+        <button type="button" data-act="strum" title="Hear it (this computer's speakers)">♪ Strum</button>
+        <button type="button" data-act="add" class="primary" title="Add this shape to the tab sheet">+ Tab</button>
+        <button type="button" data-act="reset" title="Back to the inversion's best shape">Reset</button>
+      </div>
+      <div class="could"><b>What it could be</b><ol></ol></div>
+    </section>
+  </main>
+
+  <section class="sheet" aria-label="Tab sheet">
+    <header>
+      <h2>Tab sheet</h2>
+      <span class="muted" id="sheetCount"></span>
+      <span class="spacer"></span>
+      <button type="button" id="both" title="Add the chord, then its inversion">+ Both</button>
+      <button type="button" id="undo" title="Take the last chord off the sheet">Undo</button>
+      <button type="button" id="copy" title="Copy the tab as text">Copy</button>
+      <button type="button" id="save" title="Download the tab as a .txt file">Download .txt</button>
+      <button type="button" id="clear" title="Empty the sheet">Clear</button>
+    </header>
+    <pre id="tab" aria-live="polite"></pre>
+  </section>
+
+  <script src="vendor/apk-contracts/apk-contracts.global.js"></script>
+  <script src="/FrontEnd/shared/apk-bus.js"></script>
+  <script src="vendor/apk-softapp/apk-softapp.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

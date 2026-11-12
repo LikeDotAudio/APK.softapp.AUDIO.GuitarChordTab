@@ -1,0 +1,9 @@
+{
+  "name": "guitar-chord-tab",
+  "private": true,
+  "type": "module",
+  "description": "No build, no dependencies. npm test = node unit tests of the chord theory.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

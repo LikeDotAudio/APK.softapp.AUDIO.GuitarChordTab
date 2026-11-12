@@ -1,0 +1,15 @@
+{
+  "id": "AUDIO-GuitarChordTab",
+  "name": "Guitar Chord Tab Maker",
+  "icon": "🎸",
+  "entry": "index.html",
+  "tech": "web",
+  "group": "Utilities",
+  "subGroup": "Instruments",
+  "kind": "web",
+  "class": "execution",
+  "role": "execution",
+  "stage": null,
+  "description": "A chord on a standard-tuned guitar neck (E A D G B E) with one of its inversions right beside it. Pick or type a chord, step through every playable shape, or put fingers on the neck and it says what the chord could be. Strum it, add shapes to a tab sheet and copy or download it. Follows Tune of Day's chords live over the bus.",
+  "feeds": []
+}
