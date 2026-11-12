@@ -15,3 +15,9 @@ AUDIO.GuitarChordTab is static files, served as they sit in the tree.
   the real broker, Tune of Day's 4-bar loop drove the necks (A#9 → Bb9, Cmaj9) bar by bar.
 - **Vendor:** `vendor/apk-softapp` and `vendor/apk-contracts` are copied from TIME.TuneOfDayMidi's
   current copies (`vendor_contract_web.py --check` / `vendor_shared_web.py --check` ok).
+
+## Delivered 2026-11-11
+
+From this repository's own commits (the commit message is the record):
+
+- re-vendor apk-contracts web bundle: contracts 2.4.0 retires APK.audio/Tests/{suite} (ROAD-3729) (`8c71c33`)
