@@ -46,3 +46,7 @@ Remote: https://github.com/LikeDotAudio/APK.softapp.AUDIO.GuitarChordTab
 - [Principles](Documentation/🏛Philosophy/PRINCIPLES.md) — what it keeps.
 - [Architecture](Documentation/🧩Manual and Artifacts/ARCHITECTURE.md) — how it is used, its parts, its data flow.
 - [Delivery](Documentation/🌍Publishing/DELIVERY.md) — which image carries it and where it lands.
+
+<!-- wiki:smoke -->
+**Smoke test** — ❌ FAIL 1/2 since 2026-11-11 22:40 EST — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+<!-- /wiki:smoke -->
