@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | AUDIO.GuitarChordTab architecture |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.AUDIO.GuitarChordTab — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — AUDIO.GuitarChordTab |
 <!-- /wiki:index -->
