@@ -18,6 +18,8 @@ underneath.
   **tab sheet**, kept in this browser; **Copy** and **Download .txt** take it away.
 - **Follow Tune of Day**: each chord Tune of Day plays becomes the chord here, live.
 
+**Documents**: [Manual](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/MANUAL.md) · [Contracts](Documentation/%F0%9F%A4%9DStandards%20and%20Protocols/CONTRACTS.md) · [Character](Documentation/%F0%9F%8F%9BPhilosophy/CHARACTER.md) · [Ideas](Documentation/%F0%9F%92%A1Notes%20and%20Ideas/DEVELOPMENT-IDEAS.md)
+
 ## SDK and the bus
 
 Loads the full softapp SDK: `vendor/apk-contracts` (topics, tokens, report contract),
