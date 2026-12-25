@@ -40,7 +40,7 @@ Follow another app:
 
 The left card shows the chord and the right card shows an inversion. A cross means a muted string. A ring means an open string. The gold dot is the lowest note. The line `x02010` gives the frets from low E to high e. The tab sheet is at the bottom.
 
-The screenshot was made without a broker, so the status says `bus lost`.
+The screenshot shows the tile without a broker, so the status says `bus lost`.
 
 ## Troubleshooting
 | Problem | Cause | Action |
@@ -56,4 +56,4 @@ The screenshot was made without a broker, so the status says `bus lost`.
 - A shape uses at most four fingers and four frets of reach. A barre counts as one finger.
 - The list holds the best 40 shapes.
 - The tab sheet stays in this browser.
-- The sound is synthesised. It is not a sampled guitar.
+- The tile synthesises the sound. It does not use a sampled guitar.
